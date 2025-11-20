@@ -5,8 +5,6 @@ Name: Sean Brennan
 Notes: All sections except Date section are complete as per the instructions. */
 /* SECTION 1 */
 
-https://lucid.app/lucidspark/b31d904d-56e0-4bc1-8434-f8485a28dd86/edit?viewport_loc=-139%2C21%2C1676%2C1499%2C0_0&invitationId=inv_1cfa2ffa-5696-42f6-82f7-e4621ceef391
-
 
 /* SECTION 2 */
 
